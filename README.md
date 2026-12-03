@@ -30,3 +30,16 @@ Il menu online è ancora dimostrativo. Le due immagini del menu ricevute sono in
 ## Aggiornamento v7
 - Rimossa la parola “Residence” da tutto il sito.
 - Corretto l’allineamento della hero: il logo non si sovrappone più alla scritta “Ristorante · Beaulard”.
+
+
+## Aggiornamento v8
+- Aggiunto WhatsApp con lo stesso numero delle prenotazioni.
+- Corretto il menu centrale mobile: ora ha sempre sfondo opaco anche dopo lo scroll.
+- Aggiunta chiusura del menu con ESC.
+
+
+## Aggiornamento v9
+- Cambio lingua IT / FR / EN.
+- Lingua memorizzata nel browser.
+- Tradotte le sezioni principali e i pulsanti.
+- Il menu fotografico PDF resta in italiano.
